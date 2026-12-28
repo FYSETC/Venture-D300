@@ -1,0 +1,2 @@
+image&config/Fysetc_Venture_Delta-Raspberry_OS-v0.1.img.xz.002 filter=lfs diff=lfs merge=lfs -text
+image&config/Fysetc_Venture_Delta-Raspberry_OS-v0.1.img.xz.001 filter=lfs diff=lfs merge=lfs -text
