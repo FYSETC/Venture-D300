@@ -32,10 +32,11 @@ Once you have the `.img` file:
 
 1. Insert a suitable microSD card into your computer.
 2. Open [Raspberry Pi Imager](https://www.raspberrypi.com/software/).
-3. Choose **Use Custom** and select the extracted `.img` file.
-4. Select your microSD card.
-5. Start the write process and wait for verification to complete.
-6. Safely eject the microSD card when finished.
+3. Choose **No Filtering**
+4. Choose **Use Custom** and select the extracted `.img` file.
+5. Select your microSD card.
+6. Start the write process and wait for verification to complete.
+7. Safely eject the microSD card when finished.
 
 **Warning:** Writing the image will erase the existing contents of the selected microSD card. Make sure you select the correct storage device.
 
